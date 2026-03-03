@@ -1,0 +1,46 @@
+body {
+    background-color: #0f172a;
+    color: #f8fafc;
+}
+
+/* Etiquetas si las usas */
+.dark-label {
+    color: #94a3b8;
+    font-size: 0.9rem;
+}
+
+/* INPUTS */
+.dark-input {
+    display: block;
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+
+    background-color: #1e293b;
+    border: 1px solid #334155;
+    color: white;
+    border-radius: 6px;
+}
+
+.dark-input:focus {
+    background-color: #1e293b;
+    color: white;
+    border-color: #38bdf8;
+    box-shadow: 0 0 0 2px rgba(56, 189, 248, 0.2);
+    outline: none;
+}
+
+/* BOTÓN */
+.dark-button {
+    background-color: #38bdf8;
+    border: none;
+    color: #0f172a;
+    padding: 10px 20px;
+    border-radius: 6px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.dark-button:hover {
+    opacity: 0.9;
+}

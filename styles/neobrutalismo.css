@@ -1,0 +1,46 @@
+body {
+    background-color: #f1f5f9;
+    font-family: Arial, sans-serif;
+    padding: 40px;
+}
+
+/* Contenedor */
+#form-container {
+    width: 420px;
+}
+
+/* INPUTS */
+.neo-input {
+    display: block;
+    width: 100%;
+    margin-bottom: 15px;
+    padding: 10px;
+
+    border: 3px solid #000;
+    border-radius: 0px;
+    box-shadow: 4px 4px 0px #000;
+}
+
+.neo-input:focus {
+    box-shadow: 2px 2px 0px #000;
+    border-color: #000;
+    outline: none;
+}
+
+/* BOTÓN */
+.neo-button {
+    background-color: #ffde03; /* Amarillo vibrante */
+    color: black;
+    border: 3px solid #000;
+    border-radius: 0px;
+    font-weight: 900;
+    padding: 10px 20px;
+    cursor: pointer;
+
+    box-shadow: 5px 5px 0px #000;
+}
+
+.neo-button:active {
+    box-shadow: 1px 1px 0px #000;
+    transform: translate(2px, 2px);
+}
